@@ -1,0 +1,9 @@
+{
+  "rules": {
+    "eslint/no-unused-vars": "warn",
+    "eslint/no-console": "off",
+    "react/jsx-no-target-blank": "error",
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn"
+  }
+}

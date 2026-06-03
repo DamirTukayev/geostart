@@ -1,0 +1,4 @@
+{
+  "extends": "../../packages/config-ts/tsconfig.base.json",
+  "include": ["src/**/*", ".storybook/**/*"]
+}

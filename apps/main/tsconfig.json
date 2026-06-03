@@ -1,0 +1,16 @@
+{
+  "extends": "../../packages/config-ts/tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./src/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../../packages/icons" },
+    { "path": "../../packages/ui-kit" },
+    { "path": "../../packages/map-kit" },
+    { "path": "../../packages/api" }
+  ]
+}

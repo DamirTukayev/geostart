@@ -1,0 +1,21 @@
+{
+  "name": "geostart-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GeoStart Monorepo containing apps and shared packages",
+  "scripts": {
+    "dev:main": "turbo dev --filter=main",
+    "dev:storybook": "turbo dev --filter=storybook",
+    "build": "turbo build",
+    "lint": "oxlint .",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check ."
+  },
+  "devDependencies": {
+    "oxfmt": "^0.53.0",
+    "oxlint": "^0.15.5",
+    "turbo": "^2.4.4",
+    "typescript": "^5.7.3"
+  },
+  "packageManager": "pnpm@10.12.4"
+}

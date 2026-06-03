@@ -1,0 +1,11 @@
+{
+  "extends": "./packages/config-ts/tsconfig.base.json",
+  "files": [],
+  "references": [
+    { "path": "./packages/icons" },
+    { "path": "./packages/ui-kit" },
+    { "path": "./packages/map-kit" },
+    { "path": "./packages/api" },
+    { "path": "./apps/main" }
+  ]
+}
